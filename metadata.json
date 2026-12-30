@@ -1,0 +1,6 @@
+{
+  "name": "Hollowmere Offline World Editor",
+  "description": "3D world editor for Hollowmere offline v16, with packed asset loading, 640x640 world piece editing, dungeon viewer, and direct offline folder saving.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
